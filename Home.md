@@ -1,6 +1,6 @@
 Welcome to the lit-graph wiki!
 
-This lit framework component is a simple and easy to use 2 dimensional graphing library. Thanks for checking this out!
+This lit framework component is a simple and easy to use 2 dimensional graphing library. This component was created for the need of graphing ski resort data in my [Ski-Resort-Dashboard](https://github.com/Laughing-Man-Studios/Ski-Resort-Dashboard) project, but I figured it would be useful for anyone wanting a simple graphing component, so I decided to make it a generic and published library for anyone to use. Thanks for checking this out!
 
 # Release Documentation
 I am using the Semantic Release GitHub Action to bump the version of the project as well as add release notes for each release. More information on using Semantic Release can be found [here](https://github.com/semantic-release/semantic-release).
