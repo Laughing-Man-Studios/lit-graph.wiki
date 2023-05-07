@@ -16,7 +16,7 @@ Will only support rendering line graphs.
 ## Architecture
 The component architecture will roughly be the same as in V1. Some added improvements will include:
 * Using properties and state in the main component to share data across the mixins.
-* Introducing custom converters for attributes so I can do type checking and format the data in a way that makes the most sense for the mixins to consume.
+* ~~Introducing custom converters for attributes so I can do type checking and format the data in a way that makes the most sense for the mixins to consume~~.
 * Using CSS styles to control most of the layout and theming of the graph (won't be editable by the user)
 # V3 - Multiple Graph Types
 Will introduce support for bar and circle graphs as well as color theming and user type definition.
