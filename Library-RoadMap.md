@@ -3,7 +3,7 @@
 Currently there isn't one since the library is still under development.
 ## Architecture
 The component uses an SVG element to render the graphics of the graph. I am currently using mixins to divide the up the functionality of rendering the graph. I am using a single main component for the user to import and use, which is then extended by the mixins to add the graph rendering functionality. The rendering is divided into two different cycles: initial and final. The initial render is used to load all of the individual SVG components into the DOM with some components like the plot and lines in their final places, while other components like the labels are just rendered at the 0 coordinates of the graph. I am also rendering a loading screen that will cover the entire viewport of the graph. The final render will get the dimensions of the of the unplaced SVG elements and update their coordinates in relation to their respective dimensions.  
-# V2 - Working Component
+# V2 - Working Component (**RELEASED!**)
 Will only support rendering line graphs.
 ## API
 ```
